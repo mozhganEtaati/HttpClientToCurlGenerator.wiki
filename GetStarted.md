@@ -13,7 +13,6 @@ To add the package to your project from **NuGet**, use the following command:
 dotnet add package HttpClientToCurl
 ```
 
----
 Or visit the NuGet page here:
 [HttpClientToCurl on NuGet.org](https://www.nuget.org/packages/HttpClientToCurl)
 
@@ -21,8 +20,6 @@ Or visit the NuGet page here:
 ## ⚡ Quick Start
 
 You have **3 ways** to see the generated curl script result:
-
----
 
 ### 1️⃣ Put it in a string variable
 
