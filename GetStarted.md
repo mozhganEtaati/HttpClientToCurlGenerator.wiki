@@ -19,7 +19,7 @@ Or visit the NuGet page here:
 ---
 ## ⚡ Quick Start
 
-### Generate curl directly from HttpClient
+### curl from HttpClient
 
 You have **3 ways** to see the generated curl script result from HttpClient:
 
