@@ -21,7 +21,7 @@ Or visit the NuGet page here:
 
 ### 🌀 CURL from HttpClient
 
-You have **3 ways** to see the generated curl script result from HttpClient:
+You have **3 Quick ways** to see the generated curl script result from HttpClient:
 
 #### 1️⃣ Put it in a string variable
 
@@ -42,5 +42,31 @@ httpClientInstance.GenerateCurlInConsole(httpRequestMessage);
 
 ```csharp
 httpClientInstance.GenerateCurlInFile(httpRequestMessage);
+```
+ **Notice**: You can set specific configurations for your result using the optional second parameter.
+
+### 🌀 CURL from HttpRequestMessage
+
+You have **3 Quick ways** to see the generated curl script result from HttpRequestMessage:
+
+#### 1️⃣ Put it in a string variable
+
+```csharp
+string curlResult = httpRequestMessage.GenerateCurlInString(new Uri("http://localhost:1213/v1/"));
+```
+
+#### 2️⃣ Show it in the IDE console
+
+```csharp
+httpRequestMessage.GenerateCurlInConsole(new Uri("http://localhost:1213/v1/"));
+```
+ **Notice**: when the curl script was written in the console, maybe your IDE console applies WordWrap automatically. you should remove enters from the script.
+
+ **Notice**: You can set specific configurations for your result in the optional second parameter.
+
+#### 3️⃣ Write it into a file
+
+```csharp
+httpRequestMessage.GenerateCurlInFile(new Uri("http://localhost:1213/v1/"));
 ```
  **Notice**: You can set specific configurations for your result using the optional second parameter.
