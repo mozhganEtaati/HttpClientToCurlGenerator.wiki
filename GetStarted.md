@@ -11,3 +11,6 @@ To add the package to your project from **NuGet**, use the following command:
 
 ```bash
 dotnet add package HttpClientToCurl
+
+Or visit the NuGet page:
+👉[ NuGet Package Address](https://www.nuget.org/packages/HttpClientToCurl)
