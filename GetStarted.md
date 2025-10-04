@@ -35,12 +35,13 @@ string curlScript = httpClientInstance.GenerateCurlInString(httpRequestMessage);
 ```csharp
 httpClientInstance.GenerateCurlInConsole(httpRequestMessage);
 ```
-###### Notice: when the curl script was written in the console, maybe your IDE console applies WordWrap automatically. you should remove enters from the script.
-###### Notice: You can set specific configurations for your result in the optional second parameter.
+ **Notice**: when the curl script was written in the console, maybe your IDE console applies WordWrap automatically. you should remove enters from the script.
+
+ **Notice**: You can set specific configurations for your result in the optional second parameter.
 
 ### 3️⃣ Write it into a file
 
 ```csharp
 httpClientInstance.GenerateCurlInFile(httpRequestMessage);
 ```
-###### Notice: You can set specific configurations for your result using the optional second parameter.
+ **Notice**: You can set specific configurations for your result using the optional second parameter.
