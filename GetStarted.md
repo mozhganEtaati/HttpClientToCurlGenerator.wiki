@@ -13,4 +13,4 @@ To add the package to your project from **NuGet**, use the following command:
 dotnet add package HttpClientToCurl
 
 Or visit the NuGet page:
-👉[ NuGet Package Address](https://www.nuget.org/packages/HttpClientToCurl)
+👉 NuGet Package Address
