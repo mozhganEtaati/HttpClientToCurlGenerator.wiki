@@ -16,3 +16,31 @@ dotnet add package HttpClientToCurl
 ---
 Or visit the NuGet page here:
 [HttpClientToCurl on NuGet.org](https://www.nuget.org/packages/HttpClientToCurl)
+
+---
+## ⚡ Quick Start
+
+You have **3 ways** to see the generated curl script result:
+
+---
+
+### 1️⃣ Put it in a string variable
+
+```csharp
+string curlScript = httpClientInstance.GenerateCurlInString(httpRequestMessage);
+```
+
+### 2️⃣ Show it in the IDE console
+
+```csharp
+httpClientInstance.GenerateCurlInConsole(httpRequestMessage);
+```
+###### Notice: when the curl script was written in the console, maybe your IDE console applies WordWrap automatically. you should remove enters from the script.
+###### Notice: You can set specific configurations for your result in the optional second parameter.
+
+### 3️⃣ Write it into a file
+
+```csharp
+httpClientInstance.GenerateCurlInFile(httpRequestMessage);
+```
+###### Notice: You can set specific configurations for your result using the optional second parameter.
