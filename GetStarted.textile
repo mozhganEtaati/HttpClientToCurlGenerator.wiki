@@ -12,4 +12,4 @@ dotnet add package HttpClientToCurl
 pc..
 
 Or visit the NuGet page here:  
-"HttpClientToCurl on NuGet.org":https://www.nuget.org/packages/HttpClientToCurl
+"HttpClientToCurl":https://www.nuget.org/packages/HttpClientToCurl
