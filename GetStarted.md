@@ -19,15 +19,17 @@ Or visit the NuGet page here:
 ---
 ## ⚡ Quick Start
 
-You have **3 ways** to see the generated curl script result:
+### Generate curl directly from HttpClient
 
-### 1️⃣ Put it in a string variable
+You have **3 ways** to see the generated curl script result from HttpClient:
+
+#### 1️⃣ Put it in a string variable
 
 ```csharp
 string curlScript = httpClientInstance.GenerateCurlInString(httpRequestMessage);
 ```
 
-### 2️⃣ Show it in the IDE console
+#### 2️⃣ Show it in the IDE console
 
 ```csharp
 httpClientInstance.GenerateCurlInConsole(httpRequestMessage);
@@ -36,7 +38,7 @@ httpClientInstance.GenerateCurlInConsole(httpRequestMessage);
 
  **Notice**: You can set specific configurations for your result in the optional second parameter.
 
-### 3️⃣ Write it into a file
+#### 3️⃣ Write it into a file
 
 ```csharp
 httpClientInstance.GenerateCurlInFile(httpRequestMessage);
