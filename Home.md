@@ -1,6 +1,6 @@
 # HttpClientToCurl
 
-**HttpClientToCurl** is an extension that helps you easily view everything set in your `HttpClient` or `HttpRequestMessage` as an equivalent **cURL** command.
+**HttpClientToCurl** is an extension in **.NET** that helps you easily view everything set in your `HttpClient` or `HttpRequestMessage` as an equivalent **cURL** command.
 
 ---
 
@@ -13,7 +13,6 @@
 ---
 
 ## 🚀 Why it’s useful
-
-- Makes debugging HTTP requests **simpler and faster**.
+- When working with APIs in .NET, one of the most common challenges is debugging requests. We often want to see exactly what gets sent - headers, body, query strings, everything. This package makes debugging HTTP requests **simpler and faster**.
 - Helps you **create or update Postman collections** when you don’t already have one for the external service or Provider you’re working with.
 - Saves time compared to manually reproducing requests in Postman or other tools.
