@@ -19,7 +19,7 @@ Or visit the NuGet page here:
 ---
 ## ⚡ Quick Start
 
-you can see quick sample of get curl from HttpClient or HttpRequestMessage in .Net below:
+you can see quick samples of get curl from HttpClient or HttpRequestMessage in .Net below:
 
 ### 🌀 HttpClient
 
