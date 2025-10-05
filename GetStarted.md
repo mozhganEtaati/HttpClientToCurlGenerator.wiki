@@ -14,7 +14,7 @@ dotnet add package HttpClientToCurl
 ```
 
 Or visit the NuGet page here:
-[HttpClientToCurl on NuGet.org](https://www.nuget.org/packages/HttpClientToCurl)
+[HttpClientToCurl](https://www.nuget.org/packages/HttpClientToCurl)
 
 ---
 ## ⚡ Quick Start
