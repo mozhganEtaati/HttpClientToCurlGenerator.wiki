@@ -19,7 +19,7 @@ Or visit the NuGet page here:
 ---
 ## ⚡ Quick Start
 
-### 🌀 CURL from HttpClient
+### 🌀 HttpClient
 
 You have **3 Quick ways** to see the generated curl script result from HttpClient:
 
@@ -45,7 +45,7 @@ httpClientInstance.GenerateCurlInFile(httpRequestMessage);
 ```
  **Notice**: You can set specific configurations for your result using the optional second parameter.
 
-### 🌀 CURL from HttpRequestMessage
+### 🌀HttpRequestMessage
 
 You have **3 Quick ways** to see the generated curl script result from HttpRequestMessage:
 
