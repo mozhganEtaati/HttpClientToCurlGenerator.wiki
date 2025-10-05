@@ -88,3 +88,32 @@ class Program
     }
 }
 ```
+## Sample4 without HttpRequestMessage and HttpRequestHeader
+
+```csharp
+using System;
+using System.Net.Http;
+using System.Text;
+using HttpClientToCurl;
+
+class Program
+{
+    static void Main()
+    {
+     var requestObject = new { name = "sara", requestId = 10001001, amount = 20000, };
+
+     JsonContent jsonContent = JsonContent.Create(requestObject);
+
+     var requestUri = "api/test";
+
+     using var httpClient = new HttpClient();
+     httpClient.BaseAddress = new Uri("http://localhost:1213/v1/");
+
+     string curl = httpClient.GenerateCurlInString(
+     httpMethod: HttpMethod.Post, requestUri: requestUri, httpContent: jsonContent);
+
+     Console.WriteLine("Generated curl command:\n");
+     Console.WriteLine(curl);
+    }
+}
+```
