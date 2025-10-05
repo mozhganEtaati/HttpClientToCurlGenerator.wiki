@@ -19,6 +19,8 @@ Or visit the NuGet page here:
 ---
 ## ⚡ Quick Start
 
+you can see quick sample of get curl from HttpClient or HttpRequestMessage in .Net below:
+
 ### 🌀 HttpClient
 
 You have **3 Quick ways** to see the generated curl script result from HttpClient:
