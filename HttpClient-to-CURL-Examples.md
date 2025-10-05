@@ -1,6 +1,5 @@
-# Generate Curl from HttpClient in .Net
-
-## 1.Generate Curl In String
+# Generate Curl from HttpClient in string
+## Sample1
 
 ```csharp
 using System;
@@ -28,7 +27,7 @@ class Program
 }
 ```
 
-## 2.Generate Curl In String without HttpRequestMessage
+## Sample2 without HttpRequestMessage
 
 ```csharp
 using System;
