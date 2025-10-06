@@ -1,5 +1,5 @@
 # Generate Curl from HttpClient in string
-## Sample1
+## Simple Request
 
 ```csharp
 using System;
@@ -27,7 +27,7 @@ class Program
 }
 ```
 
-## Sample2 without HttpRequestMessage
+## Request without HttpRequestMessage
 
 ```csharp
 using System;
@@ -57,7 +57,7 @@ class Program
     }
 }
 ```
-## Sample3 without HttpRequestMessage and RequestUri
+## Request without HttpRequestMessage and RequestUri
 
 ```csharp
 using System;
@@ -88,7 +88,7 @@ class Program
     }
 }
 ```
-## Sample4 without HttpRequestMessage and HttpRequestHeader
+## Request without HttpRequestMessage and HttpRequestHeader
 
 ```csharp
 using System;
