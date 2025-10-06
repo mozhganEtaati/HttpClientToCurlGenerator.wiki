@@ -21,7 +21,7 @@ Or visit the NuGet page here:
 
 you can see quick samples of get curl from HttpClient or HttpRequestMessage in .Net below:
 
-### 🌀 HttpClient
+### 🌀 HttpClient Extension
 
 You have **3 Quick ways** to see the generated curl script result from HttpClient:
 
@@ -47,7 +47,7 @@ httpClientInstance.GenerateCurlInFile(httpRequestMessage);
 ```
  **Notice**: You can set specific configurations for your result using the optional second parameter.
 
-### 🌀HttpRequestMessage
+### 🌀HttpRequestMessage Extension
 
 You have **3 Quick ways** to see the generated curl script result from HttpRequestMessage:
 
