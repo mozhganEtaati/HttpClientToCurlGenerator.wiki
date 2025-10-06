@@ -2,7 +2,7 @@
 
 💡 The examples below use POST requests,but the package also supports GET, PUT, DELETE, and PATCH and works with JSON, XML, or other content types.
 
-## Simple Request
+## Using HttpRequestMessage
 
 ```csharp
 using System;
@@ -30,7 +30,7 @@ class Program
 }
 ```
 
-## Request without HttpRequestMessage
+## Without HttpRequestMessage
 
 ```csharp
 using System;
@@ -60,7 +60,7 @@ class Program
     }
 }
 ```
-## Request without HttpRequestMessage and RequestUri
+## Without HttpRequestMessage and RequestUri
 
 ```csharp
 using System;
@@ -91,7 +91,7 @@ class Program
     }
 }
 ```
-## Request without HttpRequestMessage and HttpRequestHeader
+## Without HttpRequestMessage and Headers
 
 ```csharp
 using System;
