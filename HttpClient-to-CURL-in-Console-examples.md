@@ -1,5 +1,5 @@
 # Generate Curl from HttpClient in Console
-## Sample
+## Request
 
 ```csharp
 using System;
