@@ -1,5 +1,4 @@
-💡 The examples below use POST requests, but the package also supports GET, PUT, DELETE, and PATCH and works with JSON, XML, or other content types.
-
+💡 The examples below use POST requests via the **HttpClient extension**, but the package also supports GET, PUT, DELETE, and PATCH, and works with JSON, XML, or other content types.
 ## Code Example
 
 ```csharp
