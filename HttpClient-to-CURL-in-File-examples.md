@@ -1,5 +1,5 @@
 # Generate Curl from HttpClient in File
-## Sample
+## SampleRequest
 
 ```csharp
 using System;
