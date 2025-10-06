@@ -1,7 +1,7 @@
 # Generate Curl from HttpClient in File
 💡 The examples below use POST requests, but the package also supports GET, PUT, DELETE, and PATCH and works with JSON, XML, or other content types.
 
-## Sample Request
+## Code Example
 
 ```csharp
 using System;
