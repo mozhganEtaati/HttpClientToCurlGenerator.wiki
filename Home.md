@@ -16,3 +16,15 @@
 - When working with APIs in .NET, one of the most common challenges is debugging requests. We often want to see exactly what gets sent - headers, body, query strings, everything. This package makes debugging HTTP requests **simpler and faster**.
 - Helps you **create or update Postman collections** when you don’t already have one for the external service or Provider you’re working with.
 - Saves time compared to manually reproducing requests in Postman or other tools.
+
+## 🌐 Supported Methods & Formats
+
+The HttpClientToCurl extension fully supports all major HTTP methods:
+GET, POST, PUT, DELETE, and PATCH.
+
+You can easily generate a valid cURL command for any of these request types.
+
+In addition, your request body doesn’t need to be limited to JSON —
+it can also use XML, form-data, or any other custom content type defined in your HttpRequestMessage.
+
+✨ This flexibility lets you generate CURL scripts for a wide range of APIs — no matter what protocol or data format they use.
