@@ -41,6 +41,7 @@ class Program
             // Log the curl command for debugging or testing.
             // This generates a curl command that can be imported into Postman.
             // Use it to check and compare against all the requirements.
+            // config is optional
 
             client.GenerateCurlInConsole(request, config => { config.EnableCodeBeautification = true; });
 
