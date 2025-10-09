@@ -5,12 +5,11 @@
 ```csharp
 using System.Text;
 using System.Text.Json;
+using HttpClientToCurl;
 
-namespace HttpClientToCurl.Sample.InConsole;
-
-public static class ApiCaller
+class Program
 {
-    public static async Task MakeApiCall()
+    static async Task Main()
     {
         string apiUrl = "https://jsonplaceholder.typicode.com/posts";
 
