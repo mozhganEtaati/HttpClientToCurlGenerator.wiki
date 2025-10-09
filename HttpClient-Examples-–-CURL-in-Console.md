@@ -42,7 +42,7 @@ class Program
             // This generates a curl command that can be imported into Postman.
             // Use it to check and compare against all the requirements.
 
-            client.GenerateCurlInConsole(request);
+            client.GenerateCurlInConsole(request, config => { config.EnableCodeBeautification = true; });
 
             // Send the request
             HttpResponseMessage response = await client.SendAsync(request);
