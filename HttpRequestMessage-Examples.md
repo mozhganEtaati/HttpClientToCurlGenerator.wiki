@@ -24,3 +24,9 @@ class Program
     }
 }
 ```
+## Code Example - CURL in File
+```csharp
+```
+## Code Example - CURL in Console
+```csharp
+```
