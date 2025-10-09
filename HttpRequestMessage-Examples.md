@@ -64,7 +64,7 @@ class Program
 
             // Generate a curl command and write it to a file for debugging or testing.
             // This command can be imported into Postman for checking and comparing against all the requirements.
-            // config is optional
+            // Config is optional
             request.GenerateCurlInFile(baseAddress, config =>
             {
                 // Customize file configuration if needed
@@ -136,7 +136,7 @@ class Program
 
             // Generate a curl command and write it to a file for debugging or testing.
             // This command can be imported into Postman for checking and comparing against all the requirements.
-            // config is optional
+            // Config is optional
             request.GenerateCurlInConsole(baseAddress, config => { config.EnableCodeBeautification = true; });
 
             // Send the request
