@@ -18,44 +18,44 @@ Or visit the NuGet page here: <a href="https://www.nuget.org/packages/HttpClient
 ---
 ## ⚡ Quick Start
 
-You can see quick samples of get curl from **HttpClient** or **HttpRequestMessage** in .Net below:
+You can see quick samples of getting curl from **HttpClient** or **HttpRequestMessage** in .NET below:
 
-### 🌀 HttpClient Extension
+### HttpClient Extension
 
-You have **3 Quick ways** to see the generated curl script result from HttpClient:
+You have **3 Quick ways** to see the generated curl script result from **HttpClient**:
 
-#### 1️⃣ Put it in a string variable
+#### Put it in a string variable
 
 ```csharp
 string curlScript = httpClientInstance.GenerateCurlInString(httpRequestMessage);
 ```
 
-#### 2️⃣ Show it in the IDE console
+#### Show it in the IDE console
 
 ```csharp
 httpClientInstance.GenerateCurlInConsole(httpRequestMessage);
 ```
-#### 3️⃣ Write it into a file
+#### Write it into a file
 
 ```csharp
 httpClientInstance.GenerateCurlInFile(httpRequestMessage);
 ```
-### 🌀HttpRequestMessage Extension
+### HttpRequestMessage Extension
 
 You have **3 Quick ways** to see the generated curl script result from HttpRequestMessage:
 
-#### 1️⃣ Put it in a string variable
+#### Put it in a string variable
 
 ```csharp
 string curlResult = httpRequestMessage.GenerateCurlInString(new Uri("http://localhost:1213/v1/"));
 ```
 
-#### 2️⃣ Show it in the IDE console
+#### Show it in the IDE console
 
 ```csharp
 httpRequestMessage.GenerateCurlInConsole(new Uri("http://localhost:1213/v1/"));
 ```
-#### 3️⃣ Write it into a file
+#### Write it into a file
 
 ```csharp
 httpRequestMessage.GenerateCurlInFile(new Uri("http://localhost:1213/v1/"));
