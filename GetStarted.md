@@ -42,7 +42,7 @@ httpClientInstance.GenerateCurlInFile(httpRequestMessage);
 ```
 ### HttpRequestMessage Extension
 
-You have **3 Quick ways** to see the generated curl script result from HttpRequestMessage:
+You have **3 Quick ways** to see the generated curl script result from **HttpRequestMessage**:
 
 #### Put it in a string variable
 
