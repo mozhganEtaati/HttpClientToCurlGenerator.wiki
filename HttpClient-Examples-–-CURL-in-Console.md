@@ -10,10 +10,11 @@ class Program
 {
     static async Task Main()
     {
-        string apiUrl = "https://jsonplaceholder.typicode.com/posts";
+        var requestUri = "api/test";
 
         // Create an instance of HttpClient
         HttpClient client = new();
+        client.BaseAddress = new Uri("http://localhost:1213/v1/");
 
         try
         {
@@ -21,7 +22,7 @@ class Program
              string requestBody = /*lang=json,strict*/ @"{""name"":""sara"",""requestId"":10001001,""amount"":20000}";
 
             // Create HttpRequestMessage with the POST verb
-            HttpRequestMessage request = new(HttpMethod.Post, apiUrl);
+            HttpRequestMessage request = new(HttpMethod.Post, requestUri);
 
             // Set up the request headers
             request.Headers.Add("Authorization", "Bearer YourAccessToken"); // Add any necessary headers
