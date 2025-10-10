@@ -4,7 +4,7 @@
 
 ## 🔍 What it does
 
-- Converts your `HttpClient` or `HttpRequestMessage` request into a **curl script**.
+- Converts your **`HttpClient`** or **`HttpRequestMessage`** request into a **curl script**.
 - Let's you **verify** whether the generated data is correct before sending it to an external service or Provider.
 - If you encounter an error, you can **run the curl script**, inspect the output, and quickly identify and fix the problem.
 
