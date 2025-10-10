@@ -1,6 +1,6 @@
 # HttpClientToCurl
 
-**HttpClientToCurl** is an extension in **.NET** that helps you easily view everything set in your `HttpClient` or `HttpRequestMessage` as an equivalent **cURL** command.
+**HttpClientToCurl** is an extension in **.NET** that helps you easily view everything set in your `HttpClient` or `HttpRequestMessage` as an equivalent **CURL** command.
 
 ## 🔍 What it does
 
