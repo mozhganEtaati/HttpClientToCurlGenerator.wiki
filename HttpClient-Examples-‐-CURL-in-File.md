@@ -26,8 +26,8 @@ class Program
             // Set up the request headers
             request.Headers.Add("Authorization", "Bearer YourAccessToken"); // Add any necessary headers
 
-            // Set the request content with the JSON payload
-            request.Content = new StringContent(jsonPayload, Encoding.UTF8, "application/json");
+            // Set the request content with the requestBody 
+            request.Content = new StringContent(requestBody, Encoding.UTF8, "application/json");
 
             // Generate a curl command and write it to a file for debugging or testing.
             // This command can be imported into Postman for checking and comparing against all the requirements.
