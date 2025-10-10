@@ -157,7 +157,7 @@ class Program
 
             // Generate a curl command and write it to a file for debugging or testing.
             // This command can be imported into Postman for checking and comparing against all the requirements.
-            // Config is the Second Parameter
+            // Config is the Second and an optional parameter
             client.GenerateCurlInFile(request, config =>
             {
                 // Customize file configuration if needed
