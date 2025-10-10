@@ -18,7 +18,7 @@
 The HttpClientToCurl extension fully supports all major HTTP methods:
 GET, POST, PUT, DELETE, and PATCH.
 
-You can easily generate a valid cURL command for any of these request types.
+You can easily generate a valid CURL command for any of these request types.
 
 In addition, your request body doesn’t need to be limited to JSON.
 It can also use XML, form-data, or any other custom content type defined in your HttpRequestMessage.
