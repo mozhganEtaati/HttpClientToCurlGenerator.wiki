@@ -1,4 +1,4 @@
-💡 The examples below use POST requests via the **HttpClient extension**, but the package also supports GET, PUT, DELETE, and PATCH, and works with JSON, XML, or other content types.
+💡 The examples below use POST requests via the **HttpClient extension**.
 ## Code Example
 
 ```csharp
@@ -17,16 +17,8 @@ class Program
 
         try
         {
-            // Create a sample JSON payload using a strongly-typed object
-            var payload = new
-            {
-                title = "New Post",
-                body = "This is the body of the new post",
-                userId = 1
-            };
-
-            // Serialize the object to a JSON string
-            string jsonPayload = JsonSerializer.Serialize(payload);
+            // Create a sample Serialized JSON 
+             string requestBody = /*lang=json,strict*/ @"{""name"":""sara"",""requestId"":10001001,""amount"":20000}";
 
             // Create HttpRequestMessage with the POST verb
             HttpRequestMessage request = new(HttpMethod.Post, apiUrl);
@@ -39,7 +31,7 @@ class Program
 
             // Generate a curl command and write it to a file for debugging or testing.
             // This command can be imported into Postman for checking and comparing against all the requirements.
-            // config is optional
+            // Config is the Second Parameter
             client.GenerateCurlInFile(request, config =>
             {
                 // Customize file configuration if needed
