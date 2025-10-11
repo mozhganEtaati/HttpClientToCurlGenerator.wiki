@@ -27,7 +27,7 @@ You have **3 Quick ways** to see the generated curl script result from **HttpCli
 #### Put it in a string variable
 
 ```csharp
-string curlScript = httpClientInstance.GenerateCurlInString(httpRequestMessage);
+string curlResult = httpClientInstance.GenerateCurlInString(httpRequestMessage);
 ```
 
 #### Show it in the IDE console
@@ -39,6 +39,10 @@ httpClientInstance.GenerateCurlInConsole(httpRequestMessage);
 
 ```csharp
 httpClientInstance.GenerateCurlInFile(httpRequestMessage);
+```
+*Additionally*, there is another overload option for adding everything as plain:
+```cs
+httpClientInstance.GenerateCurlInString(yourHttpMethod, "yourRequestUri", "yourHeader", "yourContent");
 ```
 ### HttpRequestMessage Extension
 
@@ -53,10 +57,10 @@ string curlResult = httpRequestMessage.GenerateCurlInString(new Uri("http://loca
 #### Show it in the IDE console
 
 ```csharp
-httpRequestMessage.GenerateCurlInConsole(new Uri("http://localhost:1213/v1/"));
+httpRequestMessageInstance.GenerateCurlInConsole(new Uri("http://localhost:1213/v1/"));
 ```
 #### Write it into a file
 
 ```csharp
-httpRequestMessage.GenerateCurlInFile(new Uri("http://localhost:1213/v1/"));
+httpRequestMessageInstance.GenerateCurlInFile(new Uri("http://localhost:1213/v1/"));
 ```
