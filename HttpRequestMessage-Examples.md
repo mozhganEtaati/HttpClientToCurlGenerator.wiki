@@ -1,4 +1,5 @@
-💡 The examples below use POST requests via the **HttpRequestMessage extension**.
+💡 The examples below use POST requests via the **HttpRequestMessage extension**.You can see more samples in the Functional Tests Directory.
+[More Samples](https://github.com/amingolmahalle/HttpClientToCurlGenerator/tree/master/HttpRequestMessageToCurlTest/FunctionalTest)
 
 ## CURL in String
 
@@ -27,6 +28,11 @@ class Program
 }
 ```
 ## CURL in File
+
+If the path variable is null or empty, then the file is created in yourProjectPath/bin/Debug/netx.0
+
+If the filename variable is null or empty, then the current date will be set for it with this format: yyyyMMdd
+
 ```csharp
 using System.Text;
 using HttpClientToCurl;
@@ -58,7 +64,7 @@ class Program
             // Log the curl command for debugging or testing.
             // This generates a curl command that can be imported into Postman.
             // Use it to check and compare against all the requirements.
-            // Config is the Second and an optional parameter
+            // Config is the second, and an optional parameter
 
             request.GenerateCurlInFile(baseAddress, config =>
             {
@@ -124,9 +130,13 @@ class Program
             // Log the curl command for debugging or testing.
             // This generates a curl command that can be imported into Postman.
             // Use it to check and compare against all the requirements.
-            // Config is the Second and an optional parameter
+            // You can customize the console configuration if needed
+            // Config is the Second and an optional parameter. 
 
-            request.GenerateCurlInConsole(baseAddress, config => { config.EnableCodeBeautification = true; });
+            request.GenerateCurlInConsole(baseAddress, config => { 
+                                                 config.TurnOn = true; // Enable generating curl command to console
+                                                 config.NeedAddDefaultHeaders = true; // Specify if default headers should be included
+                                                 config.EnableCodeBeautification = false; });
 
             client.BaseAddress = baseAddress;
             // Send the request
