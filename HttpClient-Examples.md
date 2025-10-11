@@ -26,9 +26,9 @@ class Program
         using var httpClient = new HttpClient();
         httpClient.BaseAddress = new Uri("http://localhost:1213/v1/");
 
-        string curl= httpClient.GenerateCurlInString(httpRequestMessage);
+        string curlResult = httpClient.GenerateCurlInString(httpRequestMessage);
         Console.WriteLine("Generated curl command:\n");
-        Console.WriteLine(curl);
+        Console.WriteLine(curlResult);
     }
 }
 ```
@@ -56,10 +56,10 @@ class Program
      using var httpClient = new HttpClient();
      httpClient.BaseAddress = new Uri("http://localhost:1213/v1/");
 
-     string curl= httpClient.GenerateCurlInString(
+     string curlResult = httpClient.GenerateCurlInString(
      HttpMethod.Post, requestUri, httpRequestHeaders, jsonContent);
         Console.WriteLine("Generated curl command:\n");
-        Console.WriteLine(curl);
+        Console.WriteLine(curlResult);
     }
 }
 ```
@@ -86,14 +86,14 @@ class Program
      httpClient.BaseAddress = new Uri("http://localhost:1213/v1/");
 
 
-     string curl= httpClient.GenerateCurlInString(
+     string curlResult = httpClient.GenerateCurlInString(
                             httpMethod: HttpMethod.Post, 
                             httpRequestHeaders: httpRequestHeaders, 
                             httpContent: jsonContent,
                             requestUri: string.Empty);
 
      Console.WriteLine("Generated curl command:\n");
-     Console.WriteLine(curl);
+     Console.WriteLine(curlResult);
     }
 }
 ```
@@ -118,15 +118,19 @@ class Program
      using var httpClient = new HttpClient();
      httpClient.BaseAddress = new Uri("http://localhost:1213/v1/");
 
-     string curl = httpClient.GenerateCurlInString(
+     string curlResult = httpClient.GenerateCurlInString(
      httpMethod: HttpMethod.Post, requestUri: requestUri, httpContent: jsonContent);
 
      Console.WriteLine("Generated curl command:\n");
-     Console.WriteLine(curl);
+     Console.WriteLine(curlResult);
     }
 }
 ```
 ## CURL in File
+
+If the path variable is null or empty, then the file is created in yourProjectPath/bin/Debug/netx.0
+
+If the filename variable is null or empty, then the current date will be set for it with this format: yyyyMMdd
 
 ```csharp
 using System.Text;
@@ -159,7 +163,7 @@ class Program
 
             // Generate a curl command and write it to a file for debugging or testing.
             // This command can be imported into Postman for checking and comparing against all the requirements.
-            // Config is the Second and an optional parameter
+            // Config is the second, and an optional parameter
             client.GenerateCurlInFile(request, config =>
             {
                 // Customize file configuration if needed
@@ -227,6 +231,7 @@ class Program
             // Use it to check and compare against all the requirements.
             // You can customize the console configuration if needed
             // Config is the Second and an optional parameter. 
+
             client.GenerateCurlInConsole(request, config => { 
                                                  config.TurnOn = true; // Enable generating curl command to console
                                                  config.NeedAddDefaultHeaders = true; // Specify if default headers should be included
