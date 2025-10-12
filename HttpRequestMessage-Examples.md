@@ -143,10 +143,12 @@ class Program
             // You can customize the console configuration if needed
             // Config is the Second and an optional parameter. 
 
-            request.GenerateCurlInConsole(baseAddress, config => { 
-                                                 config.TurnOn = true; // Enable generating curl command to console
-                                                 config.NeedAddDefaultHeaders = true; // Specify if default headers should be included
-                                                 config.EnableCodeBeautification = false; });
+            request.GenerateCurlInConsole(baseAddress, config => 
+            { 
+               config.TurnOn = true; // Enable generating curl command to console
+               config.NeedAddDefaultHeaders = true; // Specify if default headers should be included
+               config.EnableCodeBeautification = false; 
+            });
 
             client.BaseAddress = baseAddress;
             // Send the request
