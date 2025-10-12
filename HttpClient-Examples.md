@@ -167,8 +167,8 @@ curl -X POST 'http://localhost:1213/v1/api/test' -H 'Content-Type: application/j
 
 ## CURL in File
 
-In the file config option, if the path variable is null or empty, then the file is created in yourProjectPath/bin/Debug/netx.0 
-And if the filename variable is null or empty, then the current date will be set for it with this format: yyyyMMdd
+In the file config option, if the path variable is null or empty, then the file is created in **yourProjectPath/bin/Debug/netx.0** 
+And if the filename variable is null or empty, then the current date will be set for it with this format: **yyyyMMdd**
 
 ```csharp
 using System.Text;
@@ -276,10 +276,12 @@ class Program
             // You can customize the console configuration if needed
             // Config is the Second and an optional parameter. 
 
-            client.GenerateCurlInConsole(request, config => { 
-                                                 config.TurnOn = true; // Enable generating curl command to console
-                                                 config.NeedAddDefaultHeaders = true; // Specify if default headers should be included
-                                                 config.EnableCodeBeautification = false; });
+            client.GenerateCurlInConsole(request, config => 
+             { 
+              config.TurnOn = true; // Enable generating curl command to console
+              config.NeedAddDefaultHeaders = true; // Specify if default headers should be included
+              config.EnableCodeBeautification = false; 
+              });
 
             // Send the request
             HttpResponseMessage response = await client.SendAsync(request);
