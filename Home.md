@@ -13,7 +13,7 @@
 - Helps you **create or update Postman collections** when you don’t already have one for the external service or Provider you’re working with.
 - Saves time compared to manually reproducing requests in Postman or other tools.
 
-## 🧩 Other Features
+## 🧩 Supported Methods 
 
 The HttpClientToCurl extension fully supports all major HTTP methods:
 GET, POST, PUT, DELETE, and PATCH.
