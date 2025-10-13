@@ -51,7 +51,7 @@ You have **3 Quick ways** to see the generated curl script result from **HttpReq
 #### Put it in a string variable
 
 ```csharp
-string curlResult = httpRequestMessage.GenerateCurlInString(new Uri("http://localhost:1213/v1/"));
+string curlResult = httpRequestMessageInstance.GenerateCurlInString(new Uri("http://localhost:1213/v1/"));
 ```
 
 #### Show it in the IDE console
